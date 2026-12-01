@@ -1,0 +1,96 @@
+#include <stdio.h>
+#include <math.h>
+#include "geometrie.h"
+
+PUNCT_CITIT citirePunct2D(void)
+{
+    PUNCT_CITIT ans;
+    ans.ok = true;
+
+    if (scanf("%lf%lf", &ans.p.x, &ans.p.y) != 2)
+    {
+        ans.ok = false;
+    }
+
+    return ans;
+}
+
+void afisarePunct2D(PUNCT a)
+{
+    printf("(%.2lf,%.2lf)", a.x, a.y);
+}
+
+bool citireVectorPuncte2D(PUNCT v[], int n)
+{
+    PUNCT_CITIT pct;
+    int i;
+    for (i = 0; i < n; ++i)
+    {
+        pct = citirePunct2D();
+        if (!pct.ok)
+        {
+            return false;
+        }
+        v[i] = pct.p;
+    }
+    return true;
+}
+
+void afisareVarfuri(PUNCT v[], int n)
+{
+    printf("(");
+    int i;
+    for (i = 0; i < n - 1; ++i)
+    {
+        afisarePunct2D(v[i]);
+    }
+    afisarePunct2D(v[n - 1]);
+    printf(")");
+}
+
+double distanta(PUNCT a, PUNCT b)
+{
+    return sqrt((a.x - b.x) * (a.x - b.x) + (a.y - b.y) * (a.y - b.y));
+}
+
+double semiperimetru(double a, double b, double c)
+{
+    return (a + b + c) / 2.0;
+}
+
+double perimetru(PUNCT v[], int n)
+{
+    double ans = 0;
+    int i;
+    for (i = 1; i < n; ++i)
+    {
+        ans += distanta(v[i - 1], v[i]);
+    }
+
+    ans += distanta(v[n - 1], v[0]);
+    return ans;
+}
+
+double ariaTriunghi(PUNCT a, PUNCT b, PUNCT c)
+{
+    double ans = 0;
+    double AB = distanta(a, b);
+    double AC = distanta(a, c);
+    double BC = distanta(c, b);
+
+    double semiPerim = semiperimetru(AB, AC, BC);
+    ans = sqrt(semiPerim * (semiPerim - AB) * (semiPerim - AC) * (semiPerim - BC));
+    return ans;
+}
+
+double ariaPoligon(PUNCT v[], int n)
+{
+    double ans = 0;
+    int i;
+    for (i = 1; i < n - 1; ++i)
+    {
+        ans += ariaTriunghi(v[0], v[i], v[i + 1]);
+    }
+    return ans;
+}
+
