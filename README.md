@@ -1,5 +1,4 @@
-# College Solutions
-These are my solutions for labs at college because SOMEONE wanted to see 'how it's going'
+# College Solutions These are my solutions for labs at college because SOMEONE wanted to see 'how it's going'
 
 # Year 1
 ## Semester 1
@@ -15,7 +14,7 @@ These are my solutions for labs at college because SOMEONE wanted to see 'how it
 | 07            | 🔴 | 🔴 | 🟠 | 🟠 | 🟠 | 🔴 | 🔴 | 🟠 | 🔴 | 🟠 | 🔴 |  🔴|    |    |    |    |    |    |    |    |    |
 | 08            | 🟢 | 🟢 | 🟢 | 🟠 | 🔴 | 🟠 | 🔴 |    |    |    |    |    |    |    |    |    |    |    |    |    |    |
 | 09            | 🟢 | 🟢 | 🟢 | 🟠 | 🟠 | 🔴 | 🔴 | 🔴 | 🔴 |    |    |    |    |    |    |    |    |    |    |    |    |
-| 10            | 🟢 | 🔴 | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 | 🔴 |    |    |    |    |    |    |    |    |    |    |    |    |    |
+| 10            | 🟢 | 🔴 | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 | 🟢 |    |    |    |    |    |    |    |    |    |    |    |    |    |
 
 🔴 - Not done
 
